@@ -1,0 +1,1 @@
+import{s as e}from"./checkInVersions-dNV0GLEf.js";var t={1:[`14`,!0],2:[`$20`,!0],3:[`5x + 4`,!0,!1],5:[null,!1],7:[`40 square cm`,!1],9:[`8`,!0,!0]};function n(){let n={},r={},i={};return e[7].forEach((e,a)=>{let[o,s=!0,c]=t[a]||[];n[e.syllabusArea]=o||e.answer,r[e.syllabusArea]=s,typeof c==`boolean`&&(i[e.syllabusArea]=c)}),{answers:n,sureness:r,secondTries:i}}export{n as t};

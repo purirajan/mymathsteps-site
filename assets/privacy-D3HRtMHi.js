@@ -1,0 +1,1 @@
+import{t as e}from"./Legal-B0O5sURo.js";var t=e,n=e=>e.replace(/\/$/,``)===`/privacy`?{}:null;export{t as Page,n as resolve};

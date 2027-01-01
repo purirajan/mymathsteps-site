@@ -1,0 +1,1 @@
+import{n as e}from"./SharedCheckIn-C-bIF4OA.js";var t=e,n=e=>e.replace(/\/$/,``)===`/shared-check-in`?{}:null;export{t as Page,n as resolve};

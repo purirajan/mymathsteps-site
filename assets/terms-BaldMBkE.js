@@ -1,0 +1,1 @@
+import{n as e}from"./Legal-B0O5sURo.js";var t=e,n=e=>e.replace(/\/$/,``)===`/terms`?{}:null;export{t as Page,n as resolve};

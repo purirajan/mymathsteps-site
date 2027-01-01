@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>MyMathSteps</title>
+  <path d="M12 2H52a10 10 0 0 1 10 10V52a10 10 0 0 1-10 10H12a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z" fill="#2348B0"/>
+  <rect x="1" y="11" width="13" height="5" rx="2.5" fill="#8FACF2"/>
+  <rect x="1" y="24" width="13" height="5" rx="2.5" fill="#8FACF2"/>
+  <rect x="1" y="37" width="13" height="5" rx="2.5" fill="#8FACF2"/>
+  <rect x="1" y="50" width="13" height="5" rx="2.5" fill="#8FACF2"/>
+  <path d="M21 53V41H32V53ZM43 53V15H54V53Z" fill="#fff"/>
+  <path d="M32 53V28H43V53Z" fill="#FFC928"/>
+</svg>
